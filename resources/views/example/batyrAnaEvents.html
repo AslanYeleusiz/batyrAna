@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Batyr Ana - Календарь Мероприятий</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffba27",
+                        "tertiary-fixed": "#ffdcc5",
+                        "background": "#f8f9fa",
+                        "on-tertiary-container": "#ffd7bd",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "eco-leaf": "#83C5BE",
+                        "tertiary-container": "#8e5426",
+                        "primary-container": "#006d77",
+                        "on-primary-fixed-variant": "#004f56",
+                        "secondary-container": "#ffb702",
+                        "on-tertiary-fixed": "#301400",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "surface-dim": "#d9dadb",
+                        "surface-container": "#edeeef",
+                        "surface-container-lowest": "#ffffff",
+                        "batyr-ana-rose": "#E29578",
+                        "surface-gray": "#E9ECEF",
+                        "primary-fixed-dim": "#82d3de",
+                        "surface-container-low": "#f3f4f5",
+                        "secondary": "#7d5800",
+                        "on-surface-variant": "#3e494a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-container": "#6b4b00",
+                        "on-primary-fixed": "#001f23",
+                        "outline-variant": "#bec8ca",
+                        "text-main": "#212529",
+                        "surface-tint": "#006972",
+                        "primary": "#00535b",
+                        "surface-variant": "#e1e3e4",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#191c1d",
+                        "surface-container-high": "#e7e8e9",
+                        "tourism-sky": "#0081A7",
+                        "on-secondary-fixed-variant": "#5e4100",
+                        "outline": "#6f797a",
+                        "on-background": "#191c1d",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#6d390c",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed": "#ffdea9",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb783",
+                        "on-primary-container": "#9becf7",
+                        "inverse-primary": "#82d3de",
+                        "tertiary": "#713d10",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#9ff0fb",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#271900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-margin": "24px",
+                        "section-gap": "64px",
+                        "base": "8px",
+                        "card-padding": "20px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "button": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "button": ["16px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim docked full-width top-0 bg-surface-container-low dark:bg-surface-container-lowest shadow-sm z-40 hidden md:block sticky">
+<div class="flex justify-between items-center w-full px-container-margin py-4 max-w-7xl mx-auto">
+<!-- Brand Logo -->
+<div class="text-headline-md font-headline-md text-batyr-ana-rose dark:text-tertiary-fixed-dim">
+                Batyr Ana
+            </div>
+<!-- Navigation Links -->
+<nav class="flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Community</a>
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Specialists</a>
+<!-- Active Item -->
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 text-label-md font-label-md active:scale-95 duration-150 ease-in-out" href="#">Events</a>
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Chat</a>
+</nav>
+<!-- Trailing Icons -->
+<div class="flex items-center gap-4 text-primary dark:text-primary-fixed-dim">
+<button class="hover:text-primary dark:hover:text-primary-fixed transition-colors"><span class="material-symbols-outlined">notifications</span></button>
+<button class="hover:text-primary dark:hover:text-primary-fixed transition-colors"><span class="material-symbols-outlined">account_circle</span></button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-container-margin py-8 md:py-12">
+<!-- Header Section -->
+<div class="mb-12">
+<h1 class="text-display-lg font-display-lg text-primary mb-4 hidden md:block">Календарь мероприятий</h1>
+<h1 class="text-headline-lg-mobile font-headline-lg-mobile text-primary mb-4 md:hidden">Календарь мероприятий</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl">Присоединяйтесь к нашим вебинарам, тренингам и офлайн-встречам. Развивайтесь, находите поддержку и новые знакомства в сообществе Batyr Ana.</p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Calendar Widget (Sticky on Desktop) -->
+<div class="lg:col-span-4 lg:sticky lg:top-24">
+<div class="bg-surface-container-lowest rounded-xl p-card-padding shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-container-high">
+<!-- Calendar Header -->
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-headline-md font-headline-md text-on-surface">Июнь 2024</h2>
+<div class="flex gap-2">
+<button class="p-2 rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-2 rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<!-- Days of Week -->
+<div class="grid grid-cols-7 gap-1 text-center mb-2">
+<span class="text-label-md font-label-md text-outline">Пн</span>
+<span class="text-label-md font-label-md text-outline">Вт</span>
+<span class="text-label-md font-label-md text-outline">Ср</span>
+<span class="text-label-md font-label-md text-outline">Чт</span>
+<span class="text-label-md font-label-md text-outline">Пт</span>
+<span class="text-label-md font-label-md text-outline">Сб</span>
+<span class="text-label-md font-label-md text-outline">Вс</span>
+</div>
+<!-- Dates Grid (Simplified Example) -->
+<div class="grid grid-cols-7 gap-1 text-center">
+<div class="p-2 text-outline-variant text-body-md font-body-md">27</div>
+<div class="p-2 text-outline-variant text-body-md font-body-md">28</div>
+<div class="p-2 text-outline-variant text-body-md font-body-md">29</div>
+<div class="p-2 text-outline-variant text-body-md font-body-md">30</div>
+<div class="p-2 text-outline-variant text-body-md font-body-md">31</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">1</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">2</div>
+<!-- Row 2 -->
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">3</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">4</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">5</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">6</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">7</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">8</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">9</div>
+<!-- Row 3 with Events -->
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer relative">10</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer relative">11</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer relative">12</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer relative">13</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer relative">14</div>
+<div class="p-2 bg-primary text-on-primary font-bold rounded-full shadow-md cursor-pointer relative">15<span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-white rounded-full"></span></div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer relative">16</div>
+<!-- Row 4 -->
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer relative">17</div>
+<div class="p-2 text-on-surface text-body-md font-body-md font-bold rounded-full cursor-pointer relative">18<span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-batyr-ana-rose rounded-full"></span></div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">19</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">20</div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">21</div>
+<div class="p-2 text-on-surface text-body-md font-body-md font-bold rounded-full cursor-pointer relative">22<span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-batyr-ana-rose rounded-full"></span></div>
+<div class="p-2 text-on-surface text-body-md font-body-md hover:bg-surface-container-high rounded-full cursor-pointer">23</div>
+</div>
+</div>
+<!-- Filters -->
+<div class="mt-6 flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-primary text-primary bg-primary-fixed text-label-md font-label-md">Все</button>
+<button class="px-4 py-2 rounded-full border border-surface-variant text-on-surface-variant hover:bg-surface-container-high text-label-md font-label-md">Онлайн</button>
+<button class="px-4 py-2 rounded-full border border-surface-variant text-on-surface-variant hover:bg-surface-container-high text-label-md font-label-md">Офлайн</button>
+</div>
+</div>
+<!-- Right Column: Events List -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Event Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-card-padding shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 flex flex-col sm:flex-row gap-6 border border-surface-container-high relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<!-- Date Block -->
+<div class="flex flex-col items-center justify-center bg-surface-container-low rounded-lg p-4 min-w-[100px] border border-surface-variant">
+<span class="text-headline-lg font-headline-lg text-primary">15</span>
+<span class="text-label-md font-label-md text-on-surface-variant uppercase tracking-widest">Июнь</span>
+</div>
+<!-- Info -->
+<div class="flex-1 flex flex-col justify-center">
+<div class="flex flex-wrap items-center gap-3 mb-3">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed rounded-full text-label-md font-label-md">Онлайн</span>
+<span class="text-label-md font-label-md text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">schedule</span> 18:00 - 19:30</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Вебинар: Психологическая поддержка мам</h3>
+<p class="text-body-md font-body-md text-on-surface-variant line-clamp-2">Присоединяйтесь к нашему вебинару, где эксперт-психолог расскажет о методах самоподдержки, снятия тревожности и нахождения баланса между семьей и собой.</p>
+</div>
+<!-- Action -->
+<div class="flex flex-col justify-end sm:justify-center mt-4 sm:mt-0 border-t border-surface-variant sm:border-t-0 pt-4 sm:pt-0 sm:pl-4 sm:border-l">
+<button class="bg-primary text-on-primary font-button text-button px-6 py-3 rounded-full hover:bg-surface-tint transition-colors w-full sm:w-auto shadow-sm">Зарегистрироваться</button>
+</div>
+</div>
+<!-- Event Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-card-padding shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 flex flex-col sm:flex-row gap-6 border border-surface-container-high relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary-fixed-dim"></div>
+<!-- Date Block -->
+<div class="flex flex-col items-center justify-center bg-surface-container-low rounded-lg p-4 min-w-[100px] border border-surface-variant">
+<span class="text-headline-lg font-headline-lg text-primary">18</span>
+<span class="text-label-md font-label-md text-on-surface-variant uppercase tracking-widest">Июнь</span>
+</div>
+<!-- Info -->
+<div class="flex-1 flex flex-col justify-center">
+<div class="flex flex-wrap items-center gap-3 mb-3">
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed rounded-full text-label-md font-label-md">Офлайн</span>
+<span class="text-label-md font-label-md text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">schedule</span> 14:00 - 16:00</span>
+<span class="text-label-md font-label-md text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">location_on</span> Алматы, Центр</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Арт-терапия: Раскрытие внутреннего потенциала</h3>
+<p class="text-body-md font-body-md text-on-surface-variant line-clamp-2">Живая встреча в теплой обстановке. Через творчество мы будем работать с эмоциями, искать ресурсы и просто наслаждаться процессом в кругу единомышленниц.</p>
+</div>
+<!-- Action -->
+<div class="flex flex-col justify-end sm:justify-center mt-4 sm:mt-0 border-t border-surface-variant sm:border-t-0 pt-4 sm:pt-0 sm:pl-4 sm:border-l">
+<button class="bg-primary text-on-primary font-button text-button px-6 py-3 rounded-full hover:bg-surface-tint transition-colors w-full sm:w-auto shadow-sm">Зарегистрироваться</button>
+</div>
+</div>
+<!-- Event Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-card-padding shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 flex flex-col sm:flex-row gap-6 border border-surface-container-high relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<!-- Date Block -->
+<div class="flex flex-col items-center justify-center bg-surface-container-low rounded-lg p-4 min-w-[100px] border border-surface-variant">
+<span class="text-headline-lg font-headline-lg text-primary">22</span>
+<span class="text-label-md font-label-md text-on-surface-variant uppercase tracking-widest">Июнь</span>
+</div>
+<!-- Info -->
+<div class="flex-1 flex flex-col justify-center">
+<div class="flex flex-wrap items-center gap-3 mb-3">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed rounded-full text-label-md font-label-md">Онлайн</span>
+<span class="text-label-md font-label-md text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">schedule</span> 10:00 - 12:00</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Тренинг: Финансовая грамотность для семьи</h3>
+<p class="text-body-md font-body-md text-on-surface-variant line-clamp-2">Основы планирования семейного бюджета, способы накопления и оптимизации расходов. Практические советы от финансового консультанта.</p>
+</div>
+<!-- Action -->
+<div class="flex flex-col justify-end sm:justify-center mt-4 sm:mt-0 border-t border-surface-variant sm:border-t-0 pt-4 sm:pt-0 sm:pl-4 sm:border-l">
+<button class="bg-primary text-on-primary font-button text-button px-6 py-3 rounded-full hover:bg-surface-tint transition-colors w-full sm:w-auto shadow-sm">Зарегистрироваться</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-surface-container-lowest text-on-surface-variant dark:text-outline full-width mt-section-gap w-full py-12 px-container-margin flex flex-col items-center gap-base">
+<div class="text-headline-md font-headline-md text-primary mb-4">Batyr Ana</div>
+<div class="flex flex-wrap justify-center gap-6 mb-8">
+<a class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors" href="#">Contact Support</a>
+<a class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors" href="#">About Us</a>
+<a class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors" href="#">Terms of Service</a>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant">© 2024 Batyr Ana. Mutual Stewardship.</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="bg-surface-container-lowest dark:bg-inverse-surface shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] docked full-width bottom-0 rounded-t-xl fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">forum</span>
+<span class="text-label-md font-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">diversity_1</span>
+<span class="text-label-md font-label-md">Catalog</span>
+</a>
+<!-- Active Nav Item -->
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-5 py-1 scale-90 duration-200 transition-transform" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">calendar_month</span>
+<span class="text-label-md font-label-md">Calendar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">chat_bubble</span>
+<span class="text-label-md font-label-md">Support</span>
+</a>
+</nav>
+</body></html>

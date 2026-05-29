@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Статьи психологов - Batyr Ana</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "primary-container": "#006d77",
+                        "surface": "#f8f9fa",
+                        "primary-fixed-dim": "#82d3de",
+                        "tertiary-fixed-dim": "#ffb783",
+                        "on-surface-variant": "#3e494a",
+                        "on-surface": "#191c1d",
+                        "text-main": "#212529",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-container": "#6b4b00",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary-container": "#8e5426",
+                        "surface-container-low": "#f3f4f5",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdcc5",
+                        "batyr-ana-rose": "#E29578",
+                        "tertiary": "#713d10",
+                        "primary-fixed": "#9ff0fb",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5e4100",
+                        "inverse-primary": "#82d3de",
+                        "on-tertiary-fixed-variant": "#6d390c",
+                        "on-primary-fixed": "#001f23",
+                        "on-tertiary-fixed": "#301400",
+                        "surface-variant": "#e1e3e4",
+                        "surface-dim": "#d9dadb",
+                        "on-secondary-fixed": "#271900",
+                        "secondary-container": "#ffb702",
+                        "outline-variant": "#bec8ca",
+                        "on-primary-container": "#9becf7",
+                        "tourism-sky": "#0081A7",
+                        "surface-tint": "#006972",
+                        "background": "#f8f9fa",
+                        "primary": "#00535b",
+                        "on-tertiary-container": "#ffd7bd",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-gray": "#E9ECEF",
+                        "on-primary-fixed-variant": "#004f56",
+                        "on-background": "#191c1d",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed-dim": "#ffba27",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "inverse-surface": "#2e3132",
+                        "secondary": "#7d5800",
+                        "outline": "#6f797a",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "eco-leaf": "#83C5BE",
+                        "secondary-fixed": "#ffdea9",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "card-padding": "20px",
+                        "gutter": "16px",
+                        "section-gap": "64px",
+                        "container-margin": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "label-md": ["Inter"],
+                        "button": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "button": ["16px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        .soft-shadow {
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col pt-[72px]">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-container-margin py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-8">
+<a class="text-headline-md font-headline-md text-batyr-ana-rose dark:text-tertiary-fixed-dim" href="#">Batyr Ana</a>
+<nav class="hidden md:flex gap-6">
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Community</a>
+<a class="text-label-md font-label-md text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1" href="#">Specialists</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Events</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Chat</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero & Search Section -->
+<section class="relative bg-surface-container-low py-section-gap px-container-margin">
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-6 max-w-3xl">Поддержка и знания для каждой мамы</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl">Статьи, советы и практики от профессиональных психологов для сохранения вашего ресурса и гармонии в семье.</p>
+<div class="w-full max-w-2xl relative">
+<input class="w-full bg-surface-container-lowest border-2 border-transparent focus:border-primary rounded-full py-4 pl-14 pr-6 text-body-md font-body-md shadow-sm outline-none transition-all placeholder:text-outline" placeholder="Поиск статей по темам, авторам или ключевым словам..." type="text"/>
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-outline">search</span>
+</div>
+</div>
+</section>
+<!-- Filters -->
+<section class="py-8 px-container-margin border-b border-surface-container-high">
+<div class="max-w-7xl mx-auto overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex gap-4 min-w-max">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-2 rounded-full shadow-sm">Все статьи</button>
+<button class="bg-surface-container-highest text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md px-6 py-2 rounded-full transition-colors">Послеродовая депрессия</button>
+<button class="bg-surface-container-highest text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md px-6 py-2 rounded-full transition-colors">Развитие ребенка</button>
+<button class="bg-surface-container-highest text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md px-6 py-2 rounded-full transition-colors">Забота о себе</button>
+<button class="bg-surface-container-highest text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md px-6 py-2 rounded-full transition-colors">Отношения в семье</button>
+<button class="bg-surface-container-highest text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md px-6 py-2 rounded-full transition-colors">Кризисы</button>
+</div>
+</div>
+</section>
+<div class="max-w-7xl mx-auto px-container-margin py-section-gap">
+<!-- Featured Article (Bento Style) -->
+<div class="mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">Рекомендовано для вас</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 relative rounded-xl overflow-hidden min-h-[400px] flex items-end p-8 group">
+<div class="absolute inset-0 bg-gray-200">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene, high-quality photograph of a mother gently holding her newborn baby near a window with soft, natural daylight streaming in. The lighting creates a calm, trusting, and warm atmosphere typical of modern empathetic design. The color palette features soft creams, gentle whites, and subtle earthy tones, aligning with a nurturing and high-trust environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0cp5sqdxMf0lEiW-NdctLmmb6xIavyUFiDPcpEeuAuPxql_mjTnpdXEwWFOkG2cOTYkhugk8jVL07l9ZBujznKV3f_nSmLkilAfIzyPWgOoRE2AriUk9RJrmVPlWUyJzBDBicDTj2iMYB1vQ4xT_fEsS41_begmuF0S_UIs3Irx8yy5RFDuztViU67_cdkSB8loPeXoNqFiQnTuFRgc6rkO2n7HbusPTR_Tebpbh_ToN93HJyTNc-AiC0_-m4QIQExwH-ExaOzRB9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-on-surface/30 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-xl">
+<span class="inline-block bg-batyr-ana-rose text-white font-label-md text-label-md px-3 py-1 rounded-full mb-4">Забота о себе</span>
+<h3 class="font-headline-lg text-headline-lg text-white mb-3">Как найти время на себя, когда кажется, что его нет</h3>
+<p class="font-body-md text-body-md text-surface-container-low mb-6 line-clamp-2">Практическое руководство для молодых мам по восстановлению внутренних ресурсов через микро-практики в течение дня.</p>
+<div class="flex items-center gap-4 text-surface-container-highest">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-gray-300 overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="A professional headshot of a female psychologist with a warm, empathetic smile. She has a neutral background that blends well with a light mode UI. The lighting is soft and flattering, conveying trustworthiness and approachability. The image is cropped in a tight circle suitable for an avatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl378HEOE7eA7UgtjtHbhBdjQIfeHGRhRGX-PUg2LtDOAmTa6bt9njSLwCSrW3uBShg7JJwbD2hJefWOjprssBI0TlWgZcSKJXHUcJ1Y0iyoQMXdMPJaNClAW8dMmnSsrWGNet5trdX5Azsj-va4o6aVaTubXA72F6zO997aXIys_IZ97AZkpXHOxJ-rN3oUliU-OVsiQ3PxMZjV9LswD7IHTzmo-MSBWiDmH_fqabfuQBOsroJUc567kaHMxbPczTuKLK3JI0nAH9"/>
+</div>
+<span class="font-label-md text-label-md">Анна Смирнова, Психолог</span>
+</div>
+<span class="font-label-md text-label-md flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 8 мин чтение</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-card-padding soft-shadow flex flex-col justify-between border-t-4 border-batyr-ana-rose">
+<div>
+<span class="inline-flex items-center gap-1 text-batyr-ana-rose font-label-md text-label-md mb-4 bg-error-container px-2 py-1 rounded-full"><span class="material-symbols-outlined text-[14px]">local_fire_department</span> Горячая тема</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 line-clamp-3">Справляемся с детскими истериками: метод контейнирования эмоций</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-4">Контейнирование — это способность родителя выдерживать сильные эмоции ребенка, не разрушаясь самому и помогая малышу прожить их безопасно.</p>
+</div>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-gray-300 overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="A professional headshot of a male child psychologist with a friendly, reassuring expression. The lighting is bright and soft, fitting a modern light-mode design system. The background is clean and uncluttered. The image is framed as a circular avatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBm7NlE0RLXb1SemIPu9tk4GG2M3Yh46S23Lk4FTwIob99J-uvQWjr9dlozc6tyV1zvyBwrWuYjOlgHW3kfRRtYYZ2MvIGhPy_tFFcbQfUyhRiswpO6s289WW_sZjx1BqazzXMmgEbMAJf4O56xK7bugpjXiespEjM_UnUnoFY0d2aisofkrsYEOaTOvYXWTTvcIxWPU4f7hO9eFKdWtxadbHZGFBafxCTrqK65Zlvs8uIqd7l8Mqh0VfcVn4ZFfJfPq-qGF-4BAgZ"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Игорь В.</span>
+</div>
+<span class="font-label-md text-label-md text-outline">5 мин</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Grid -->
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">Свежие материалы</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Article Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden soft-shadow hover-lift flex flex-col">
+<div class="h-48 bg-gray-200 relative">
+<img alt="" class="w-full h-full object-cover" data-alt="A minimalist and soothing flat lay image featuring an open journal, a pen, and a cup of herbal tea on a clean, light wooden table. The lighting is bright and diffuse, creating a serene and contemplative mood perfect for an article about self-care and reflection. The color palette emphasizes warm neutrals and soft greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOgEh-hV3TniW100Fn8CSSco8b1VSzzaEvtECdHBE-GDlvTqUOlzqdzktTwVU9IkRmPHFqIobBPk7ZVNxzxRTGUwCSoyRMWqD1mUgtoDaOpjXB2JVdehzX6xBhrqjJEchXtuZjky5A5uRv4DEA0RhWEkIDavWNK1sqZ7b4qq6MJ0KOjHiZuCpCNCLkrcaqlbQi8TRrIMsIYpXl43aEsAaeVJUKUR-2GLMGc5V-_Ye1WvUK7le76yOzkKV0WyDKNd_UFzi68EMKL3lD"/>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md text-primary">Послеродовая депрессия</span>
+</div>
+</div>
+<div class="p-card-padding flex flex-col flex-grow">
+<h3 class="font-headline-md text-[20px] leading-tight text-on-surface mb-2 line-clamp-2">Первые признаки выгорания: когда пора просить о помощи</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">Учимся замечать сигналы тела и психики до того, как усталость перейдет в хроническую стадию.</p>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-gray-300 overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="A professional headshot of an experienced female counselor smiling warmly. The lighting is high-key and inviting, matching a modern light theme. The background is a soft, blurred office setting. The image is cropped tightly for an avatar circle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAudD2e1e7yfopKIFnQsFWc0GxxGrZhMhP387XX0hvnqG03fWfNzvZSGpzu0qa146f4snVPKk3-cYPFt1AxnpCi1IKciA-8YXGS4xwrlXyEL0P8ifDvrFMRkyXS-3iQJ7WtECKv5dAcT8LzHNGMGWsgkSjBi8p44CC7FfAW1ZldiVh4IhF8pdFaP2e3Esigyo1pNoWaj6sCjHbf93tMmeESYrm5duD0-qyMe_g45YZb2Ae93jUC4VQ08-YB8VZcqWKkG4RI9lm2yc8Y"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Елена М.</span>
+</div>
+<span class="font-label-md text-label-md text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 10 мин</span>
+</div>
+</div>
+</article>
+<!-- Article Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden soft-shadow hover-lift flex flex-col">
+<div class="h-48 bg-gray-200 relative">
+<img alt="" class="w-full h-full object-cover" data-alt="A soft, atmospheric photo of a couple's hands gently clasped together over a warm blanket. The lighting is intimate yet bright enough for a light mode UI, conveying support, connection, and empathy. The color tones are warm and tactile, leaning towards soft browns and creams." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwHPgV8NOnEUmHg_i7jHL8g2wMFKMuWKElmwspih0Kc-bEgrom5sy27mRlNM3xK8sb5CbO_q42uYJxktQqeewgx28sEWC9yEey9bAZlXMGUeB9yS5RYEZm0CEOmTZ_7eyBBMDgmkm57xgUnZNIOd-d0QbGru7tXG5XOQtk7lgG1u5xRRzPIcrvWDRJL3qE68o-keJcelfJIHxtn1CaVsI_nhlpC_VSIjhbhC5khcGG4bzIwehbLXDstJEZHqVqLJu71uk_XSC-gzqI"/>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md text-tertiary-container">Отношения в семье</span>
+</div>
+</div>
+<div class="p-card-padding flex flex-col flex-grow">
+<h3 class="font-headline-md text-[20px] leading-tight text-on-surface mb-2 line-clamp-2">Как сохранить близость с партнером после рождения ребенка</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">С появлением малыша динамика пары меняется. Разбираем экологичные способы коммуникации в периоды недосыпа и стресса.</p>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-gray-300 overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="A friendly, approachable headshot of a female family therapist. She is well-lit with soft, natural light, projecting a trustworthy and empathetic aura. The background is a clean, out-of-focus light gray. Designed for a small circular avatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA66yveczYGycRRA3JXPXwfp6qm4nITTzA1O6iOLkzBjs0LK1aFjihd1FmGDrog5LrPX-jq8zkS7pYLdv1o9nltzBhXkV3yhQZc81FsFzs5NnEHWx1sLHV0WnWKSHLGf7Xe3ayIOs2fpVxIMbaWsBX4WA1EOvx48oSE9yL7fBTfAQ_Jp0nQZweT91FszIw_5f4ur3deoxzlCpBH42QaMuPMQkMuiTZzq6fV5mfhtAvCSbmym5Xoj_KbEwWnnPLJtyuPbY6S6WcowsIc"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Марина К.</span>
+</div>
+<span class="font-label-md text-label-md text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 6 мин</span>
+</div>
+</div>
+</article>
+<!-- Article Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden soft-shadow hover-lift flex flex-col">
+<div class="h-48 bg-gray-200 relative">
+<img alt="" class="w-full h-full object-cover" data-alt="A bright, cheerful photo of wooden educational toys scattered thoughtfully on a soft white rug. The light is soft and diffused, creating a clean, modern aesthetic suitable for an article about child development. The colors are muted pastels and natural wood tones, maintaining a calm visual rhythm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjWk4MnDS9pEh8LS76chRa11DlFGFzSg5ERDb5H8wkt5c7neh2Q64sGsfv73SrOagGpXDeqNFHj-veMUT5NFO8C7ze0VuTMBmGDCNQegWBErzXx2lTKjtsDtiYGb_J2TscWZ9eH3sM9pt4O25hniG2C5_XbUV8uyVp7L-qXhK9BCMVwZQgKPCN4bzlNEsKB4kWcA8G6mlz_X4-TGZdTBWMla3itggJ6iXYA9-jBuNs1vtPK8e2rgqIK82XW2MjjmqG9icghaarSoPl"/>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md text-secondary-container">Развитие ребенка</span>
+</div>
+</div>
+<div class="p-card-padding flex flex-col flex-grow">
+<h3 class="font-headline-md text-[20px] leading-tight text-on-surface mb-2 line-clamp-2">Кризис трех лет: инструкция по выживанию для родителей</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">Почему слово «нет» становится главным в лексиконе тоддлера и как реагировать на проявления самостоятельности.</p>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-gray-300 overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="A professional headshot of a male child psychologist with a friendly, reassuring expression. The lighting is bright and soft, fitting a modern light-mode design system. The background is clean and uncluttered. The image is framed as a circular avatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4MxCDS17ftfDonKTj-O0nx33vMrVzJjY_SeczGaO9xA3Imp2Rmk6gzWNXDKgk2PZTIuCBY0AZCfhpT4TNmlu2Hb0cb9BDK1G4pX9eI1KXe7SY1y23ETXFeW19Sn-sYVNnAQfKSZ8yvF-EJzaxWU3K82F-V-5-i6cXVJkll5bg5BWvQw9CdTrEJ9TSI3gTKwhsh-Npq2VN5bqpIgXvPU3u1uI-5TnjrPX5uku_nLZe_pbNg7YOuFZ-ev6z2SVffCtrQDz5ZnVm2YDf"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Игорь В.</span>
+</div>
+<span class="font-label-md text-label-md text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 12 мин</span>
+</div>
+</div>
+</article>
+</div>
+<div class="mt-12 text-center">
+<button class="font-button text-button text-primary border border-primary hover:bg-surface-container-low px-6 py-3 rounded-full transition-colors inline-flex items-center gap-2">
+                    Показать больше статей
+                    <span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="bg-surface-container-lowest dark:bg-inverse-surface shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 md:hidden rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="forum">forum</span>
+<span class="text-label-md font-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-5 py-1 scale-90 duration-200 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="diversity_1">diversity_1</span>
+<span class="text-label-md font-label-md">Catalog</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="calendar_month">calendar_month</span>
+<span class="text-label-md font-label-md">Calendar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="chat_bubble">chat_bubble</span>
+<span class="text-label-md font-label-md">Support</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-surface-container-lowest mt-section-gap w-full py-12 px-container-margin flex flex-col items-center gap-base mb-16 md:mb-0">
+<div class="text-headline-md font-headline-md text-primary mb-4">Batyr Ana</div>
+<div class="flex flex-wrap justify-center gap-6 mb-6">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-batyr-ana-rose transition-colors" href="#">Privacy Policy</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-batyr-ana-rose transition-colors" href="#">Contact Support</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-batyr-ana-rose transition-colors" href="#">About Us</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-batyr-ana-rose transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant dark:text-outline text-center">
+            © 2024 Batyr Ana. Mutual Stewardship.
+        </div>
+</footer>
+</body></html>

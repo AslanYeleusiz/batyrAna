@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FontAwesome Test</title>
+    <style>
+        body { padding: 20px; font-family: Arial; }
+        .test-icon { margin: 10px; font-size: 24px; }
+    </style>
+</head>
+<body>
+    <h1>FontAwesome Test Page</h1>
+    
+    <h2>FontAwesome через NPM пакет (должно работать):</h2>
+    <div class="test-icon">
+        <i class="fas fa-home"></i> Home Icon
+    </div>
+    <div class="test-icon">
+        <i class="fas fa-user"></i> User Icon
+    </div>
+    <div class="test-icon">
+        <i class="fas fa-cog"></i> Settings Icon
+    </div>
+    
+    <!-- Подключаем собранные стили -->
+    <script type="module" src="{{ mix('js/app.js') }}"></script>
+</body>
+</html>

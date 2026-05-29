@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Чистые берега Сырдарьи - Voluntour</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#ffdea9",
+                      "primary-container": "#006d77",
+                      "surface-container-low": "#f3f4f5",
+                      "on-tertiary-fixed": "#301400",
+                      "surface-container": "#edeeef",
+                      "primary": "#00535b",
+                      "on-primary-fixed-variant": "#004f56",
+                      "primary-fixed": "#9ff0fb",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#d9dadb",
+                      "secondary": "#7d5800",
+                      "tertiary-fixed-dim": "#ffb783",
+                      "batyr-ana-rose": "#E29578",
+                      "tertiary": "#713d10",
+                      "on-secondary-fixed-variant": "#5e4100",
+                      "primary-fixed-dim": "#82d3de",
+                      "background": "#f8f9fa",
+                      "secondary-container": "#ffb702",
+                      "eco-leaf": "#83C5BE",
+                      "text-main": "#212529",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#ffdcc5",
+                      "on-background": "#191c1d",
+                      "on-secondary-container": "#6b4b00",
+                      "on-surface-variant": "#3e494a",
+                      "inverse-primary": "#82d3de",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-gray": "#E9ECEF",
+                      "surface-bright": "#f8f9fa",
+                      "on-error": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-fixed-variant": "#6d390c",
+                      "on-primary-fixed": "#001f23",
+                      "on-primary-container": "#9becf7",
+                      "on-tertiary-container": "#ffd7bd",
+                      "on-error-container": "#93000a",
+                      "surface": "#f8f9fa",
+                      "tertiary-container": "#8e5426",
+                      "surface-container-highest": "#e1e3e4",
+                      "inverse-on-surface": "#f0f1f2",
+                      "surface-container-high": "#e7e8e9",
+                      "on-surface": "#191c1d",
+                      "tourism-sky": "#0081A7",
+                      "on-tertiary": "#ffffff",
+                      "surface-tint": "#006972",
+                      "surface-variant": "#e1e3e4",
+                      "secondary-fixed-dim": "#ffba27",
+                      "inverse-surface": "#2e3132",
+                      "on-secondary-fixed": "#271900",
+                      "outline-variant": "#bec8ca",
+                      "on-primary": "#ffffff",
+                      "outline": "#6f797a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "16px",
+                      "base": "8px",
+                      "container-margin": "24px",
+                      "section-gap": "64px",
+                      "card-padding": "20px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Montserrat"
+                      ],
+                      "headline-md": [
+                              "Montserrat"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Montserrat"
+                      ],
+                      "headline-lg-mobile": [
+                              "Montserrat"
+                      ],
+                      "button": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "button": [
+                              "16px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Hidden on Mobile) -->
+<nav class="hidden md:flex justify-between items-center w-full px-container-margin py-4 max-w-7xl mx-auto bg-surface/80 backdrop-blur-md shadow-sm docked full-width top-0 sticky z-50">
+<div class="flex items-center gap-4">
+<img alt="Voluntour Logo" class="h-10 w-10 rounded-md" src="https://lh3.googleusercontent.com/aida/ADBb0ug7POOkJZ3iM5OkPf_xNZgTl543W4YlFIY35N7WOI_6wiHbkKTqeGTvWqNh-dSiR5WFlyFO5P45pQdKCrtp4alw1eTUTaDmQy9Dy_7HGMLF4ctUqskItVrypMv_akXuLb7ICqXc5_axpJisyMTTrdrwJ8TL-J_8C3ttiLLJ8n_Rlii-WmqzbOdxZv50HpKD5FRungeJAxXI968cdSorb26MOTUpPbud5ZAQ2_ByfwhKuIf9BcFIeKxzuRyN"/>
+<span class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Voluntour</span>
+</div>
+<div class="flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low transition-all duration-200 rounded-md px-3 py-2 scale-95 active:scale-90 transition-transform" href="#">Tours</a>
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1 hover:bg-surface-container-low transition-all duration-200 rounded-md px-3 py-2 scale-95 active:scale-90 transition-transform" href="#">Volunteer</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low transition-all duration-200 rounded-md px-3 py-2 scale-95 active:scale-90 transition-transform" href="#">Batyr Ana</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low transition-all duration-200 rounded-md px-3 py-2 scale-95 active:scale-90 transition-transform" href="#">Impact</a>
+</div>
+<div class="flex items-center gap-4">
+<button aria-label="notifications" class="text-on-surface-variant hover:bg-surface-container-low transition-all duration-200 p-2 rounded-full scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button aria-label="account_circle" class="text-on-surface-variant hover:bg-surface-container-low transition-all duration-200 p-2 rounded-full scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-gutter md:px-container-margin py-8 pb-32 md:pb-8 flex flex-col lg:flex-row gap-8">
+<!-- Left Column: Details -->
+<div class="flex-grow lg:w-2/3 flex flex-col gap-8">
+<!-- Hero Header -->
+<header class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="bg-eco-leaf/20 text-primary-container font-label-md text-label-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">eco</span>
+                        Экология
+                    </span>
+<span class="bg-secondary-container/20 text-on-secondary-container font-label-md text-label-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">group_add</span>
+                        Сбор волонтеров открыт
+                    </span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary md:font-display-lg font-headline-lg-mobile text-headline-lg-mobile mb-2">Чистые берега Сырдарьи</h1>
+<!-- Info Row -->
+<div class="flex flex-wrap gap-x-6 gap-y-4 text-on-surface-variant font-body-md text-body-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+<span>22 июня, 09:00 - 14:00</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span>набережная реки Сырдарья</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">corporate_fare</span>
+<span>Организатор: Эко-движение Turkestan Green</span>
+</div>
+</div>
+</header>
+<!-- Hero Image / Bento Feature -->
+<div class="relative w-full h-[400px] rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] group">
+<img alt="Clean river shores" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sweeping view of a wide, sunlit riverbank featuring calm, reflecting waters bordered by native brush and tall grasses under a clear blue sky. In the foreground, a group of dedicated volunteers wearing bright, unified vests are diligently collecting refuse into large biodegradable bags, actively restoring the natural beauty of the environment. The scene radiates a sense of community, purpose, and environmental stewardship, characterized by vibrant greens, soft blues, and warm, inviting sunlight typical of a bright, hopeful morning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhsKLzuIhqy5g3xRsr5Eg4WPDM10CBpDvVNyennr0621jUg4bjrIAza-4OMnq3b2I14-WctoOYmkqHmRYIGhz5q0dDhtWhuxZcSjhw4c_PXsXmgRmdEk6Kr-xtXCIhY1G0LM4lSK4_9Ca8IWx_P1Bt26-BN-ikvG4JtJ1icAjcwEepg1T1_nqDqbJhF0rW4F95PFXz9xMY-NUJH-nyycjb-5tiRfieZmKPivO-KHB8GiKunB6B2lSkZXkvCTgaBAMUy4PMZaMm_D1L"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+</div>
+<!-- Description -->
+<section class="bg-surface-container-lowest rounded-xl p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.05)]">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Описание</h2>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                    Экологическая акция по очистке прибрежной зоны. Мы предоставляем инвентарь и перекус. Присоединяйтесь к нам, чтобы сделать берега нашей великой реки чище и безопаснее для будущих поколений. Эта акция — часть большой инициативы по сохранению водных ресурсов региона.
+                </p>
+</section>
+<!-- Requirements -->
+<section class="bg-surface-container-lowest rounded-xl p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.05)] border-l-4 border-eco-leaf">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined">inventory_2</span>
+                    Что нужно взять с собой
+                </h2>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-eco-leaf mt-1 text-[20px]">check_circle</span>
+<span>Удобную закрытую обувь (кроссовки или ботинки).</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-eco-leaf mt-1 text-[20px]">check_circle</span>
+<span>Одежду по погоде, которую не жалко испачкать.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-eco-leaf mt-1 text-[20px]">check_circle</span>
+<span>Головной убор для защиты от солнца.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-eco-leaf mt-1 text-[20px]">check_circle</span>
+<span>Многоразовую бутылку для воды (воду для пополнения мы обеспечим).</span>
+</li>
+</ul>
+</section>
+</div>
+<!-- Right Column: Sticky Action & Map -->
+<aside class="lg:w-1/3 flex flex-col gap-6">
+<!-- Sticky Action Card -->
+<div class="bg-surface-container-lowest rounded-xl p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.05)] sticky top-28 flex flex-col gap-6">
+<div class="text-center">
+<h3 class="font-headline-md text-headline-md text-primary">Присоединяйтесь!</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Осталось 15 мест для волонтеров.</p>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[70%]"></div>
+</div>
+<div class="flex justify-between text-label-md font-label-md text-outline">
+<span>35 записались</span>
+<span>50 мест всего</span>
+</div>
+<button class="w-full bg-secondary-container hover:bg-secondary text-on-secondary-container font-button text-button py-4 rounded-xl transition-colors duration-200 flex items-center justify-center gap-2 shadow-sm hover:shadow-md hover:-translate-y-[1px]">
+<span class="material-symbols-outlined">volunteer_activism</span>
+                    Участвовать
+                </button>
+<div class="flex items-center justify-center gap-2 text-label-md font-label-md text-outline-variant mt-2">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Часы волонтерства будут засчитаны</span>
+</div>
+</div>
+<!-- Map Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col">
+<div class="p-4 border-b border-surface-variant flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary text-[18px]">Место встречи</h3>
+<span class="material-symbols-outlined text-outline">map</span>
+</div>
+<!-- Static Map Placeholder Image -->
+<div class="w-full h-48 bg-surface-variant relative" data-location="Сырдарья" style="">
+<img alt="Map location" class="w-full h-full object-cover" data-alt="A highly detailed, stylized minimalist map view showing the winding path of the Syr Darya river through a modern, light-themed geographic representation. The map features a soft, pastel color palette with gentle blues for the water and light warm grays for the landmasses, characteristic of a high-end UI interface map component. A distinct, bright teal location marker pin is prominent on the riverbank, indicating a precise gathering point for a volunteer event. The overall aesthetic is clean, precise, and navigational, with subtle drop shadows adding depth to the interactive elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnMwwmRNJ4aTFSv2UTJeifW1B6NfdekV7Slf-mlM4XwivCzm4IklkDj9yK0tvGwii4FI4IvKzxtsR6nx-_Gwq27aZnpo2pKlx3Gmt5CcGcbA6iyGm20mq89HJMzHaJ_YUXJIjDsy32WM5NnwIK0htMtwNvsS4OGYRsbNL-KR4Mzf3A53WHPDq0h-9sR7ioojsm9UoupiVE_fDnqM2Guk9wQkcfFjA3FlKLKTBUlRf7veMF0drj_wkOpvzJuJdV-wRM6ChuUsfTxvTO"/>
+</div>
+<div class="p-4 text-body-md font-body-md text-on-surface-variant">
+<p>Набережная реки Сырдарья, главный спуск со стороны центрального парка.</p>
+</div>
+</div>
+</aside>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-surface border-t border-outline-variant/20 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant active:bg-surface-container-highest transition-colors scale-95 active:scale-90 transition-all p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1">travel_explore</span>
+<span class="font-label-md text-[10px]">Tours</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-2xl px-6 py-1 active:bg-surface-container-highest transition-colors scale-95 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="font-label-md text-[10px] font-bold">Volunteer</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant active:bg-surface-container-highest transition-colors scale-95 active:scale-90 transition-all p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1">family_restroom</span>
+<span class="font-label-md text-[10px]">Batyr Ana</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant active:bg-surface-container-highest transition-colors scale-95 active:scale-90 transition-all p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-[10px]">Profile</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full mt-section-gap bg-surface-container-highest flex flex-col md:flex-row justify-between items-center px-container-margin py-8 border-t border-outline-variant">
+<div class="font-headline-md text-primary mb-4 md:mb-0">
+<img alt="Voluntour Logo" class="h-8 w-8 rounded-md inline-block mr-2" src="https://lh3.googleusercontent.com/aida/ADBb0ug7POOkJZ3iM5OkPf_xNZgTl543W4YlFIY35N7WOI_6wiHbkKTqeGTvWqNh-dSiR5WFlyFO5P45pQdKCrtp4alw1eTUTaDmQy9Dy_7HGMLF4ctUqskItVrypMv_akXuLb7ICqXc5_axpJisyMTTrdrwJ8TL-J_8C3ttiLLJ8n_Rlii-WmqzbOdxZv50HpKD5FRungeJAxXI968cdSorb26MOTUpPbud5ZAQ2_ByfwhKuIf9BcFIeKxzuRyN"/>
+            Voluntour
+        </div>
+<div class="font-body-md text-body-md text-on-surface-variant mb-4 md:mb-0 text-center">
+            © 2024 Voluntour - Unity &amp; Earth
+        </div>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline decoration-primary transition-all opacity-90 hover:opacity-100" href="#">About Us</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline decoration-primary transition-all opacity-90 hover:opacity-100" href="#">Sustainability Report</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline decoration-primary transition-all opacity-90 hover:opacity-100" href="#">Safety Center</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline decoration-primary transition-all opacity-90 hover:opacity-100" href="#">Terms of Service</a>
+</div>
+</footer>
+</body></html>

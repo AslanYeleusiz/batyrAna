@@ -1,0 +1,849 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="ru">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Batyr Ana - Сообщество</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link
+            crossorigin=""
+            href="https://fonts.gstatic.com"
+            rel="preconnect"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet"
+        />
+        <script id="tailwind-config">
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        colors: {
+                            "secondary-fixed-dim": "#ffba27",
+                            "tertiary-fixed": "#ffdcc5",
+                            background: "#f8f9fa",
+                            "on-tertiary-container": "#ffd7bd",
+                            "error-container": "#ffdad6",
+                            "on-error": "#ffffff",
+                            "surface-container-highest": "#e1e3e4",
+                            "eco-leaf": "#83C5BE",
+                            "tertiary-container": "#8e5426",
+                            "primary-container": "#006d77",
+                            "on-primary-fixed-variant": "#004f56",
+                            "secondary-container": "#ffb702",
+                            "on-tertiary-fixed": "#301400",
+                            "on-secondary": "#ffffff",
+                            "surface-bright": "#f8f9fa",
+                            "surface-dim": "#d9dadb",
+                            "surface-container": "#edeeef",
+                            "surface-container-lowest": "#ffffff",
+                            "batyr-ana-rose": "#E29578",
+                            "surface-gray": "#E9ECEF",
+                            "primary-fixed-dim": "#82d3de",
+                            "surface-container-low": "#f3f4f5",
+                            secondary: "#7d5800",
+                            "on-surface-variant": "#3e494a",
+                            "inverse-on-surface": "#f0f1f2",
+                            "on-secondary-container": "#6b4b00",
+                            "on-primary-fixed": "#001f23",
+                            "outline-variant": "#bec8ca",
+                            "text-main": "#212529",
+                            "surface-tint": "#006972",
+                            primary: "#00535b",
+                            "surface-variant": "#e1e3e4",
+                            "on-error-container": "#93000a",
+                            "on-surface": "#191c1d",
+                            "surface-container-high": "#e7e8e9",
+                            "tourism-sky": "#0081A7",
+                            "on-secondary-fixed-variant": "#5e4100",
+                            outline: "#6f797a",
+                            "on-background": "#191c1d",
+                            surface: "#f8f9fa",
+                            "on-tertiary-fixed-variant": "#6d390c",
+                            "inverse-surface": "#2e3132",
+                            "secondary-fixed": "#ffdea9",
+                            "on-primary": "#ffffff",
+                            "tertiary-fixed-dim": "#ffb783",
+                            "on-primary-container": "#9becf7",
+                            "inverse-primary": "#82d3de",
+                            tertiary: "#713d10",
+                            "on-tertiary": "#ffffff",
+                            "primary-fixed": "#9ff0fb",
+                            error: "#ba1a1a",
+                            "on-secondary-fixed": "#271900",
+                        },
+                        borderRadius: {
+                            DEFAULT: "0.25rem",
+                            lg: "0.5rem",
+                            xl: "0.75rem",
+                            full: "9999px",
+                        },
+                        spacing: {
+                            "container-margin": "24px",
+                            "section-gap": "64px",
+                            base: "8px",
+                            "card-padding": "20px",
+                            gutter: "16px",
+                        },
+                        fontFamily: {
+                            button: ["Inter"],
+                            "label-md": ["Inter"],
+                            "display-lg": ["Montserrat"],
+                            "headline-md": ["Montserrat"],
+                            "body-lg": ["Inter"],
+                            "headline-lg-mobile": ["Montserrat"],
+                            "headline-lg": ["Montserrat"],
+                            "body-md": ["Inter"],
+                        },
+                        fontSize: {
+                            button: [
+                                "16px",
+                                { lineHeight: "20px", fontWeight: "600" },
+                            ],
+                            "label-md": [
+                                "14px",
+                                {
+                                    lineHeight: "20px",
+                                    letterSpacing: "0.05em",
+                                    fontWeight: "500",
+                                },
+                            ],
+                            "display-lg": [
+                                "48px",
+                                {
+                                    lineHeight: "56px",
+                                    letterSpacing: "-0.02em",
+                                    fontWeight: "700",
+                                },
+                            ],
+                            "headline-md": [
+                                "24px",
+                                { lineHeight: "32px", fontWeight: "600" },
+                            ],
+                            "body-lg": [
+                                "18px",
+                                { lineHeight: "28px", fontWeight: "400" },
+                            ],
+                            "headline-lg-mobile": [
+                                "28px",
+                                { lineHeight: "36px", fontWeight: "600" },
+                            ],
+                            "headline-lg": [
+                                "32px",
+                                { lineHeight: "40px", fontWeight: "600" },
+                            ],
+                            "body-md": [
+                                "16px",
+                                { lineHeight: "24px", fontWeight: "400" },
+                            ],
+                        },
+                    },
+                },
+            };
+        </script>
+        <style>
+            .material-symbols-outlined {
+                font-variation-settings:
+                    "FILL" 0,
+                    "wght" 400,
+                    "GRAD" 0,
+                    "opsz" 24;
+            }
+            /* Custom scrollbar for horizontal lists */
+            .scrollbar-hide::-webkit-scrollbar {
+                display: none;
+            }
+            .scrollbar-hide {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
+            /* Soft ambient shadow per guidance */
+            .ambient-shadow {
+                box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+            }
+        </style>
+    </head>
+    <body
+        class="bg-background text-on-background font-body-md text-body-md antialiased pb-24 md:pb-0"
+    >
+        <!-- TopAppBar -->
+        <header
+            class="bg-surface dark:bg-surface-dim shadow-sm sticky top-0 z-50 w-full transition-colors duration-300"
+        >
+            <div
+                class="flex justify-between items-center w-full px-container-margin py-4 max-w-7xl mx-auto"
+            >
+                <!-- Brand -->
+                <div class="flex items-center gap-2">
+                    <span
+                        class="material-symbols-outlined text-batyr-ana-rose text-3xl"
+                        style="font-variation-settings: &quot;FILL&quot; 1"
+                        >favorite</span
+                    >
+                    <span
+                        class="text-headline-md font-headline-md text-batyr-ana-rose dark:text-tertiary-fixed-dim tracking-tight"
+                        >Batyr Ana</span
+                    >
+                </div>
+                <!-- Navigation Links (Desktop only as per Responsive Pivot rule) -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <!-- Active Item (Semantic Match: Community Feed -> Community) -->
+                    <a
+                        class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 flex flex-col items-center group scale-95 duration-150 ease-in-out"
+                        href="#"
+                    >
+                        <span
+                            class="text-label-md font-label-md uppercase tracking-wider"
+                            >Community</span
+                        >
+                    </a>
+                    <!-- Inactive Items -->
+                    <a
+                        class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors flex flex-col items-center group"
+                        href="#"
+                    >
+                        <span
+                            class="text-label-md font-label-md uppercase tracking-wider"
+                            >Specialists</span
+                        >
+                    </a>
+                    <a
+                        class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors flex flex-col items-center group"
+                        href="#"
+                    >
+                        <span
+                            class="text-label-md font-label-md uppercase tracking-wider"
+                            >Events</span
+                        >
+                    </a>
+                    <a
+                        class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors flex flex-col items-center group"
+                        href="#"
+                    >
+                        <span
+                            class="text-label-md font-label-md uppercase tracking-wider"
+                            >Chat</span
+                        >
+                    </a>
+                </nav>
+                <!-- Trailing Icons -->
+                <div
+                    class="flex items-center gap-4 text-primary dark:text-primary-fixed-dim"
+                >
+                    <button
+                        class="hover:text-batyr-ana-rose transition-colors p-2 rounded-full hover:bg-surface-container-high dark:hover:bg-surface-container-highest"
+                    >
+                        <span
+                            class="material-symbols-outlined"
+                            data-icon="notifications"
+                            >notifications</span
+                        >
+                    </button>
+                    <button
+                        class="hover:text-batyr-ana-rose transition-colors p-2 rounded-full hover:bg-surface-container-high dark:hover:bg-surface-container-highest"
+                    >
+                        <span
+                            class="material-symbols-outlined"
+                            data-icon="account_circle"
+                            >account_circle</span
+                        >
+                    </button>
+                </div>
+            </div>
+        </header>
+        <!-- Main Content Canvas -->
+        <main
+            class="max-w-7xl mx-auto px-4 md:px-container-margin py-8 md:py-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter"
+        >
+            <!-- Left Column: Feed Area (8 cols) -->
+            <div class="lg:col-span-8 flex flex-col gap-6">
+                <!-- Page Header -->
+                <div class="mb-2">
+                    <h1
+                        class="text-headline-lg-mobile font-headline-lg-mobile md:text-display-lg md:font-display-lg text-on-background mb-2"
+                    >
+                        Голоса Матерей
+                    </h1>
+                    <p
+                        class="text-body-lg font-body-lg text-on-surface-variant"
+                    >
+                        Безопасное пространство для обмена опытом, поддержки и
+                        взаимной заботы.
+                    </p>
+                </div>
+                <!-- Safety Banner (Special Component) -->
+                <div
+                    class="bg-surface-container-low border border-batyr-ana-rose/20 rounded-xl p-4 flex items-start gap-4"
+                >
+                    <span
+                        class="material-symbols-outlined text-batyr-ana-rose mt-1"
+                        style="font-variation-settings: &quot;FILL&quot; 1"
+                        >shield_person</span
+                    >
+                    <div>
+                        <h3 class="text-button font-button text-on-surface">
+                            Анонимный режим доступен
+                        </h3>
+                        <p
+                            class="text-body-md font-body-md text-on-surface-variant mt-1"
+                        >
+                            Вы можете задавать вопросы и делиться историями
+                            абсолютно анонимно, выбрав соответствующую опцию при
+                            создании публикации.
+                        </p>
+                    </div>
+                </div>
+                <!-- Create Post Box (Bento/Modern) -->
+                <div
+                    class="bg-surface-container-lowest rounded-xl p-card-padding ambient-shadow mt-4"
+                >
+                    <div class="flex items-start gap-4 mb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-surface-container-highest flex-shrink-0 overflow-hidden"
+                        >
+                            <img
+                                alt="Avatar"
+                                class="w-full h-full object-cover"
+                                data-alt="A close up, soft focus portrait photograph of a young woman with a warm, empathetic smile. She is bathed in natural, diffused daylight typical of a modern, airy interior. The color grading is light and natural, aligning with the Empathetic Modernism aesthetic, utilizing soft whites and muted earthy tones to convey trust and approachability."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxklHbbDTBzT_9nG-ZaQkNWuB04EP3ZC_OWXIG8976mxMea49hk8G0lYtOGBfe9IlQykz42m1WF-OieibIQ1uaTxsn0ZMlAhh1j8BkIcTpLSgsj7Th_Ft4nXouwNEq1kXnlf0RlgRWIKB7yVu_ZBnrnJtv5NBZsI5Gu0UfU-2WHtSXrUc0T9TyQgMxVsPDeKb0zErkLVmTdBVtgLntPyNaiI6Mr1OjChGgcz9Khoab3gcEZBp-Ec6mu2yyyk6QshnBYSUmR7fxCo7o"
+                            />
+                        </div>
+                        <textarea
+                            class="w-full bg-surface-gray rounded-xl p-4 min-h-[100px] border-none focus:ring-2 focus:ring-primary-container outline-none resize-none text-body-md font-body-md text-text-main placeholder-outline"
+                            placeholder="Поделитесь своими мыслями, задайте вопрос или попросите совета..."
+                        ></textarea>
+                    </div>
+                    <div
+                        class="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pt-2 border-t border-surface-container-low"
+                    >
+                        <div class="flex gap-2">
+                            <button
+                                aria-label="Add photo"
+                                class="p-2 rounded-full text-outline hover:text-primary hover:bg-surface-container transition-colors flex items-center justify-center group"
+                            >
+                                <span
+                                    class="material-symbols-outlined group-hover:scale-110 transition-transform"
+                                    >image</span
+                                >
+                            </button>
+                            <button
+                                aria-label="Post anonymously"
+                                class="p-2 rounded-full text-outline hover:text-batyr-ana-rose hover:bg-surface-container transition-colors flex items-center justify-center group"
+                            >
+                                <span
+                                    class="material-symbols-outlined group-hover:scale-110 transition-transform"
+                                    >incognito</span
+                                >
+                            </button>
+                        </div>
+                        <div class="flex gap-3">
+                            <button
+                                class="px-6 py-2 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors font-button text-button"
+                            >
+                                Черновик
+                            </button>
+                            <button
+                                class="px-6 py-2 rounded-full bg-primary-container text-on-primary-container hover:brightness-110 transition-all font-button text-button shadow-sm"
+                            >
+                                Опубликовать
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Filter Chips -->
+                <div
+                    class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide pt-4"
+                >
+                    <button
+                        class="px-5 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md whitespace-nowrap shadow-sm"
+                    >
+                        Все записи
+                    </button>
+                    <button
+                        class="px-5 py-2 rounded-full bg-surface-gray text-on-surface-variant hover:bg-surface-variant transition-colors font-label-md text-label-md whitespace-nowrap"
+                    >
+                        Поддержка
+                    </button>
+                    <button
+                        class="px-5 py-2 rounded-full bg-surface-gray text-on-surface-variant hover:bg-surface-variant transition-colors font-label-md text-label-md whitespace-nowrap"
+                    >
+                        Советы
+                    </button>
+                    <button
+                        class="px-5 py-2 rounded-full bg-surface-gray text-on-surface-variant hover:bg-surface-variant transition-colors font-label-md text-label-md whitespace-nowrap"
+                    >
+                        Личные истории
+                    </button>
+                </div>
+                <!-- Feed Post 1: The "Support" Card (Batyr Ana specific styling) -->
+                <article
+                    class="bg-surface-container-lowest rounded-xl ambient-shadow hover:shadow-lg hover:-translate-y-[2px] transition-all duration-300 relative overflow-hidden group border-t-4 border-batyr-ana-rose"
+                >
+                    <div class="p-card-padding">
+                        <!-- Author Meta -->
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center font-bold font-button text-button"
+                                >
+                                    А
+                                </div>
+                                <div>
+                                    <h4
+                                        class="font-button text-button text-on-surface"
+                                    >
+                                        Анонимная Мама
+                                    </h4>
+                                    <span
+                                        class="text-label-md font-label-md text-outline"
+                                        >2 часа назад • В категории
+                                        <span class="text-batyr-ana-rose"
+                                            >Поддержка</span
+                                        ></span
+                                    >
+                                </div>
+                            </div>
+                            <button
+                                class="text-outline hover:text-on-surface transition-colors"
+                            >
+                                <span class="material-symbols-outlined"
+                                    >more_horiz</span
+                                >
+                            </button>
+                        </div>
+                        <!-- Content -->
+                        <h2
+                            class="text-headline-md font-headline-md text-on-surface mb-2"
+                        >
+                            Чувствую выгорание, нужен совет
+                        </h2>
+                        <p
+                            class="text-body-md font-body-md text-text-main mb-6"
+                        >
+                            Девочки, сил совсем не осталось. Ребенку год, зубы,
+                            бессонные ночи. Муж постоянно на работе. Иногда
+                            кажется, что я плохая мать, потому что злюсь от
+                            усталости. Как вы справлялись с этим периодом? Есть
+                            ли здесь психологи, которые могут дать хотя бы
+                            небольшую консультацию?
+                        </p>
+                        <!-- Batyr Ana Action Bar -->
+                        <div
+                            class="bg-surface-bright rounded-lg p-3 flex flex-wrap gap-3 items-center border border-surface-container mb-4"
+                        >
+                            <span
+                                class="text-label-md font-label-md text-on-surface-variant flex items-center gap-1"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-[18px]"
+                                    >info</span
+                                >
+                                Быстрая помощь:
+                            </span>
+                            <button
+                                class="px-4 py-1.5 rounded-full bg-surface-container-highest text-on-surface hover:bg-batyr-ana-rose hover:text-white transition-colors font-label-md text-label-md"
+                            >
+                                Обнять (42)
+                            </button>
+                            <button
+                                class="px-4 py-1.5 rounded-full bg-surface-container-highest text-on-surface hover:bg-batyr-ana-rose hover:text-white transition-colors font-label-md text-label-md"
+                            >
+                                Написать лично
+                            </button>
+                        </div>
+                        <!-- Interactions -->
+                        <div
+                            class="flex items-center gap-6 pt-4 border-t border-surface-container-low text-outline"
+                        >
+                            <button
+                                class="flex items-center gap-2 hover:text-batyr-ana-rose transition-colors group/btn"
+                            >
+                                <span
+                                    class="material-symbols-outlined group-hover/btn:scale-110 transition-transform"
+                                    >favorite</span
+                                >
+                                <span class="font-label-md text-label-md"
+                                    >156</span
+                                >
+                            </button>
+                            <button
+                                class="flex items-center gap-2 hover:text-primary transition-colors group/btn"
+                            >
+                                <span
+                                    class="material-symbols-outlined group-hover/btn:scale-110 transition-transform"
+                                    >comment</span
+                                >
+                                <span class="font-label-md text-label-md"
+                                    >34 комментария</span
+                                >
+                            </button>
+                            <button
+                                class="flex items-center gap-2 hover:text-primary transition-colors ml-auto group/btn"
+                            >
+                                <span
+                                    class="material-symbols-outlined group-hover/btn:scale-110 transition-transform"
+                                    >share</span
+                                >
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Feed Post 2: Standard Post with Image -->
+                <article
+                    class="bg-surface-container-lowest rounded-xl ambient-shadow hover:shadow-lg hover:-translate-y-[2px] transition-all duration-300 overflow-hidden group"
+                >
+                    <div class="p-card-padding pb-0">
+                        <!-- Author Meta -->
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest"
+                                >
+                                    <img
+                                        alt="Avatar"
+                                        class="w-full h-full object-cover"
+                                        data-alt="A brightly lit, candid portrait of a woman looking relaxed and happy, outdoors with a slightly blurred natural green background. The lighting is soft and natural, emphasizing the warmth and organic precision of the Empathetic Modernism style. The color palette leans towards natural greens and warm skin tones."
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBx6v7Q2NJe-yYoN-iwcyfNDwnVrjOotNOfSsWahWBr871cst1ZjRmFL9pq761ivLC-uKJuJ2RaSE0hmbOiGl8Bm8AwHGXqwdWv8JQXlnlAwejDpoGvsd60-1mYUP3Ku-MYVESb60E86OxN-usQ3KNk8hxowu9YSUIhSSTvTpi2giry9rqLmtHYj4h9P9oX5GTkr6kf83aCbdEpmHc3mtdl464GrgHTUMjvX5_BFC_0kDIQHau_mwIg196U3BHSHrk6oOuCFl0J29P"
+                                    />
+                                </div>
+                                <div>
+                                    <h4
+                                        class="font-button text-button text-on-surface"
+                                    >
+                                        Динара С.
+                                    </h4>
+                                    <span
+                                        class="text-label-md font-label-md text-outline"
+                                        >5 часов назад •
+                                        <span class="text-primary"
+                                            >Личные истории</span
+                                        ></span
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Content -->
+                        <h2
+                            class="text-headline-md font-headline-md text-on-surface mb-2"
+                        >
+                            Наш первый поход в горы с малышом!
+                        </h2>
+                        <p
+                            class="text-body-md font-body-md text-text-main mb-4"
+                        >
+                            Долго не решались, но это того стоило. Главное
+                            правило — не торопиться и иметь удобную переноску.
+                            Природа удивительно успокаивает детей. Делюсь
+                            небольшим фотоотчетом и списком вещей, которые нам
+                            реально пригодились.
+                        </p>
+                    </div>
+                    <!-- Attached Image -->
+                    <div class="w-full h-64 mt-2">
+                        <img
+                            alt="Family hike"
+                            class="w-full h-full object-cover"
+                            data-alt="A scenic, wide-angle photograph of a family standing on a verdant hillside looking out over a pristine mountain valley. The lighting is golden hour, casting soft, long shadows and highlighting the organic textures of the landscape. The aesthetic is breathtaking and peaceful, utilizing a palette of deep greens, earthy browns, and the soft golden amber of the sunlight, perfectly aligning with the organic warmth of the design system."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuT8bUZYzWCAWP9rAbExz7ukO1UIezQtqIUd-ItLZfYIijaxubthPQFITgkKfjWaTVA_ZJBE3hl3BFKYNvzTghMY_RCp5mqRftpn08fQYerHWS0y_-fThLaNp1gHcRMFNG9t_qdQo4N5yBgk6f1DP7wUqcHLZBg4-VmC-hDiu0e_tPQ7yPprg6UBoRJ9Gk9DtAAtTeNjLYuMmJF4pcFXnJKEb5vNdyuOobl8DP3UUMWGnJ0gpmglj3xyR8TDhLwDRZbUnsNCmZlKO8"
+                        />
+                    </div>
+                    <div class="p-card-padding pt-4">
+                        <!-- Interactions -->
+                        <div class="flex items-center gap-6 text-outline">
+                            <button
+                                class="flex items-center gap-2 hover:text-batyr-ana-rose transition-colors group/btn"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-batyr-ana-rose"
+                                    style="
+                                        font-variation-settings: &quot;FILL&quot;
+                                            1;
+                                    "
+                                    >favorite</span
+                                >
+                                <span
+                                    class="font-label-md text-label-md text-batyr-ana-rose"
+                                    >284</span
+                                >
+                            </button>
+                            <button
+                                class="flex items-center gap-2 hover:text-primary transition-colors group/btn"
+                            >
+                                <span
+                                    class="material-symbols-outlined group-hover/btn:scale-110 transition-transform"
+                                    >comment</span
+                                >
+                                <span class="font-label-md text-label-md"
+                                    >12 комментариев</span
+                                >
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <!-- Right Column: Sidebar (4 cols, hidden on mobile) -->
+            <aside class="hidden lg:flex lg:col-span-4 flex-col gap-6">
+                <!-- Trending Topics (Bento Card) -->
+                <div
+                    class="bg-surface-container-lowest rounded-xl p-card-padding ambient-shadow"
+                >
+                    <div class="flex items-center gap-2 mb-6">
+                        <span
+                            class="material-symbols-outlined text-secondary-container"
+                            style="font-variation-settings: &quot;FILL&quot; 1"
+                            >trending_up</span
+                        >
+                        <h3
+                            class="text-headline-md font-headline-md text-on-surface"
+                        >
+                            Популярные темы
+                        </h3>
+                    </div>
+                    <ul class="flex flex-col gap-4">
+                        <li class="group cursor-pointer">
+                            <a class="block" href="#">
+                                <div
+                                    class="text-label-md font-label-md text-outline mb-1"
+                                >
+                                    #ЗдоровьеРебенка • 1.2k постов
+                                </div>
+                                <h4
+                                    class="text-button font-button text-on-surface group-hover:text-primary transition-colors"
+                                >
+                                    Первый прикорм: с чего начать?
+                                </h4>
+                            </a>
+                        </li>
+                        <li
+                            class="group cursor-pointer pt-4 border-t border-surface-container-low"
+                        >
+                            <a class="block" href="#">
+                                <div
+                                    class="text-label-md font-label-md text-outline mb-1"
+                                >
+                                    #Психология • 850 постов
+                                </div>
+                                <h4
+                                    class="text-button font-button text-on-surface group-hover:text-primary transition-colors"
+                                >
+                                    Как сохранить отношения с мужем после родов
+                                </h4>
+                            </a>
+                        </li>
+                        <li
+                            class="group cursor-pointer pt-4 border-t border-surface-container-low"
+                        >
+                            <a class="block" href="#">
+                                <div
+                                    class="text-label-md font-label-md text-outline mb-1"
+                                >
+                                    #ЛайфхакиМам • 540 постов
+                                </div>
+                                <h4
+                                    class="text-button font-button text-on-surface group-hover:text-primary transition-colors"
+                                >
+                                    Организация пространства в детской комнате
+                                </h4>
+                            </a>
+                        </li>
+                    </ul>
+                    <button
+                        class="w-full mt-6 py-2 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors font-button text-button"
+                    >
+                        Показать все
+                    </button>
+                </div>
+                <!-- Community Rules / Support Widget -->
+                <div
+                    class="bg-[#FDF6F5] dark:bg-tertiary-fixed/10 rounded-xl p-card-padding border border-batyr-ana-rose/20 relative overflow-hidden"
+                >
+                    <!-- Decorative background blur element -->
+                    <div
+                        class="absolute -top-10 -right-10 w-32 h-32 bg-batyr-ana-rose/20 rounded-full blur-2xl pointer-events-none"
+                    ></div>
+                    <h3
+                        class="text-headline-md font-headline-md text-on-surface mb-3 relative z-10"
+                    >
+                        Наш манифест
+                    </h3>
+                    <p
+                        class="text-body-md font-body-md text-on-surface-variant mb-6 relative z-10"
+                    >
+                        Batyr Ana — это пространство эмпатии. Мы не судим, мы
+                        поддерживаем. Пожалуйста, будьте вежливы и уважайте
+                        чужой опыт.
+                    </p>
+                    <div class="flex flex-col gap-3 relative z-10">
+                        <a
+                            class="flex items-center gap-3 text-primary hover:text-batyr-ana-rose transition-colors"
+                            href="#"
+                        >
+                            <span class="material-symbols-outlined"
+                                >menu_book</span
+                            >
+                            <span class="font-button text-button"
+                                >Полные правила сообщества</span
+                            >
+                        </a>
+                        <a
+                            class="flex items-center gap-3 text-primary hover:text-batyr-ana-rose transition-colors"
+                            href="#"
+                        >
+                            <span class="material-symbols-outlined"
+                                >support_agent</span
+                            >
+                            <span class="font-button text-button"
+                                >Связаться с модератором</span
+                            >
+                        </a>
+                    </div>
+                </div>
+                <!-- Mini Specialists Highlight -->
+                <div
+                    class="bg-surface-container-lowest rounded-xl p-card-padding ambient-shadow"
+                >
+                    <h3
+                        class="text-headline-md font-headline-md text-on-surface mb-4"
+                    >
+                        Дежурные специалисты
+                    </h3>
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-eco-leaf/20 flex items-center justify-center text-primary"
+                            >
+                                <span class="material-symbols-outlined"
+                                    >psychology</span
+                                >
+                            </div>
+                            <div>
+                                <div
+                                    class="font-button text-button text-on-surface"
+                                >
+                                    Елена М.
+                                </div>
+                                <div
+                                    class="text-label-md font-label-md text-outline"
+                                >
+                                    Психолог (Онлайн)
+                                </div>
+                            </div>
+                        </div>
+                        <button
+                            class="text-primary hover:text-primary-container"
+                        >
+                            <span class="material-symbols-outlined">chat</span>
+                        </button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+        <!-- BottomNavBar (Mobile Only as per JSON & Rules) -->
+        <nav
+            class="bg-surface-container-lowest dark:bg-inverse-surface shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] docked full-width bottom-0 rounded-t-xl fixed left-0 w-full z-50 flex justify-around items-center px-4 py-2 md:hidden"
+        >
+            <!-- Active Tab (Semantic match: Feed -> Home) -->
+            <a
+                class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-5 py-1 scale-90 duration-200 transition-transform"
+                href="#"
+            >
+                <span
+                    class="material-symbols-outlined"
+                    data-icon="forum"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >forum</span
+                >
+                <span class="text-label-md font-label-md">Home</span>
+            </a>
+            <!-- Inactive Tabs -->
+            <a
+                class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors rounded-full group"
+                href="#"
+            >
+                <span
+                    class="material-symbols-outlined group-hover:scale-110 transition-transform"
+                    data-icon="diversity_1"
+                    >diversity_1</span
+                >
+                <span
+                    class="text-label-md font-label-md mt-1 hidden group-hover:block transition-all"
+                    >Catalog</span
+                >
+            </a>
+            <a
+                class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors rounded-full group"
+                href="#"
+            >
+                <span
+                    class="material-symbols-outlined group-hover:scale-110 transition-transform"
+                    data-icon="calendar_month"
+                    >calendar_month</span
+                >
+                <span
+                    class="text-label-md font-label-md mt-1 hidden group-hover:block transition-all"
+                    >Calendar</span
+                >
+            </a>
+            <a
+                class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors rounded-full group"
+                href="#"
+            >
+                <span
+                    class="material-symbols-outlined group-hover:scale-110 transition-transform"
+                    data-icon="chat_bubble"
+                    >chat_bubble</span
+                >
+                <span
+                    class="text-label-md font-label-md mt-1 hidden group-hover:block transition-all"
+                    >Support</span
+                >
+            </a>
+        </nav>
+        <!-- Footer -->
+        <footer
+            class="bg-surface-container-high dark:bg-surface-container-lowest full-width mt-section-gap w-full py-12 px-container-margin flex flex-col items-center gap-base"
+        >
+            <div class="text-headline-md font-headline-md text-primary mb-4">
+                Batyr Ana
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 mb-6">
+                <a
+                    class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors"
+                    href="#"
+                    >Privacy Policy</a
+                >
+                <a
+                    class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors"
+                    href="#"
+                    >Contact Support</a
+                >
+                <a
+                    class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors"
+                    href="#"
+                    >About Us</a
+                >
+                <a
+                    class="text-on-surface-variant text-label-md font-label-md hover:text-batyr-ana-rose transition-colors"
+                    href="#"
+                    >Terms of Service</a
+                >
+            </div>
+            <p
+                class="text-body-md font-body-md text-on-surface-variant text-center"
+            >
+                © 2024 Batyr Ana. Mutual Stewardship.
+            </p>
+        </footer>
+    </body>
+</html>
